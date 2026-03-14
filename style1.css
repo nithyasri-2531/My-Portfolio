@@ -1,0 +1,187 @@
+ *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    color:#2E2E2E;
+    background-color:#FFF0F6;
+}
+
+/* Header */
+
+header{
+    background:linear-gradient(120deg,#FF9ACD,#FF5FA2);
+    color:white;
+    text-align:center;
+    padding:25px;
+    font-size:24px;
+    letter-spacing:1px;
+}
+
+/* Navigation */
+
+nav{
+    
+    text-align:center;
+    padding:15px;
+}
+
+nav a{
+background:#ff4da6;
+color:white;
+padding:10px 20px;
+text-decoration:none;
+border-radius:5px;
+margin:5px;
+display:inline-block;
+}
+
+nav a:hover{
+    background:#E0488C;
+}
+
+/* Section */
+
+section{
+    padding:50px 20px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+}
+
+.card h2{
+    text-align:center;
+}
+/* Card */
+
+.card{
+    background:white;
+    width:70%;
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* List */
+
+.card ul{
+    font-size:18px;
+    line-height:1.8;
+}
+
+/* Headings */
+
+h1{
+    color:rgb(117, 58, 58);
+}
+
+h2{
+    color:#FF5FA2;
+    margin-bottom:15px;
+}
+
+/* Home Section */
+
+.home-container{
+    text-align:center;
+    padding:40px 15px;
+}
+
+.home-container img{
+    width:140px;
+    height:140px;
+    border-radius:50%;
+    border:3px solid #FF5FA2;
+    object-fit:cover;
+    margin-bottom:15px;
+}
+
+.hello{
+    font-size:22px;
+    margin-bottom:8px;
+}
+
+.name{
+    font-size:45px;
+    color:#FF5FA2;
+    margin:10px 0;
+}
+
+.name span{
+    color:#FF9ACD;
+}
+
+.intro{
+    font-size:18px;
+    max-width:600px;
+    margin:20px auto;
+    line-height:1.6;
+}
+
+/* Projects */
+
+.project-box{
+    background:#FFE6F2;
+    padding:20px;
+    border-radius:15px;
+    margin:15px 0;
+}
+
+.project-box:hover{
+    background:#FF5FA2;
+    color:white;
+}
+
+/* Contact */
+
+.contact{
+    text-align:center;
+}
+
+.contact p{
+    font-size:18px;
+    margin:10px;
+}
+.contact{
+text-align:center;
+margin-top:40px;
+}
+
+.contact h2{
+text-align:center;
+}
+/* Footer */
+
+footer{
+    text-align:center;
+    padding:15px;
+    background:#FF5FA2;
+    color:white;
+    margin-top:40px;
+}
+
+/* Backgrounds */
+
+.home-bg{
+    background:#FFF0F6;
+}
+
+.about-bg{
+    background:#FFF0F6;
+}
+
+.skills-bg{
+    background:#FFF0F6;
+}
+
+.projects-bg{
+    background:#FFF0F6;
+}
+
+.contact-bg{
+    background:#FFF0F6;
+}
